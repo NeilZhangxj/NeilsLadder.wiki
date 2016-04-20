@@ -20,6 +20,6 @@ Shadowsocks提供了梯子和使用梯子的免费账号， 账号会每六个�
     不放心的话可以定时向FaceBook发包，超过响应时间就重新获取账号信息
 3. 将项目制作为jar包 配置为开机自动运行
 
-    可以使用vbs将jar包注册为进程，把vbs放在windows的starup（启动项）中
+    可以使用**vbs**将jar包注册为进程，把vbs放在windows的starup（启动项）中
 
-    或者用java service wrapper把项目注册为系统服务
+    或者用**java service wrapper**把项目注册为系统服务
