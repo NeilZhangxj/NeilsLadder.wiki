@@ -9,7 +9,7 @@ Welcome to the NeilsLadder wiki!
 
 Shadowsocks提供了梯子和使用梯子的免费账号， 账号会每六个小时更换一次用户名和密码。
 
-(所有业务基本均由Java实现， 目前实现了Windows系统)
+###(所有业务基本均由Java实现， 目前实现了Windows系统)
 使用**Jsoup** 获取Shadowsocks提供的免费账号并填写在本地的配置文件中，保证梯子永久有效。
     简单的标签获取已经实现了功能，关键字获取应该会更保险
 使用**Quartz** 定时任务在规定时间重新获取并更改账号信息 
